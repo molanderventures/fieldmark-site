@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fieldmark NIL waitlist</title>
+<meta name="claude:search" content="Landing page for Fieldmark, a service that helps college and high school athletes land NIL deals that clear compliance review, priced at fair market value, with tax money set aside. Visitors join a waitlist by email and pick their role. Bold royal blue and white sports-jersey look with a sample deal card as the hero picture.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800&family=Archivo:wght@400;500;600;700&display=swap">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0b1020);--ink:light-dark(#0c1330,#eef1fb);--mute:light-dark(#4a5375,#a7b0cf);
+--blue:#1537c9;--blue2:light-dark(#0f2a9e,#1a2f8f);--hot:#ff4d1f;--line:light-dark(#dfe3f0,#243056);--card:light-dark(#ffffff,#131a33)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Archivo,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Big Shoulders Display",Impact,"Arial Narrow",sans-serif;font-weight:800;line-height:1.05;margin:0}
+h1{font-size:clamp(40px,6vw,72px)}h2{font-size:clamp(32px,4.4vw,52px)}h3{font-size:26px}
+p{margin:0}a{color:inherit}
+.band{padding-block:clamp(36px,5vw,80px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px max(5vw,16px);background:var(--blue);color:#fff}
+.logo{display:flex;align-items:center;gap:10px;font:800 28px/1 "Big Shoulders Display",sans-serif;text-decoration:none;color:#fff}
+nav .links{display:flex;gap:20px;align-items:center;flex-wrap:wrap}
+nav .links a{text-decoration:none;font-weight:600;font-size:15px}
+nav .cta{background:#fff;color:var(--blue);padding:10px 16px;border-radius:999px}
+@media(max-width:640px){nav .links a:not(.cta){display:none}}
+
+/* hero */
+.hero{background:var(--blue);color:#fff;position:relative;overflow:hidden}
+.hero:before{content:"";position:absolute;inset:auto -10% -40% 40%;height:120%;background:repeating-linear-gradient(-28deg,rgba(255,255,255,.06) 0 18px,transparent 18px 44px);pointer-events:none}
+.hgrid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(28px,5vw,72px);align-items:center;position:relative}
+@media(max-width:900px){.hgrid{grid-template-columns:minmax(0,1fr)}}
+.lede{font-size:clamp(17px,1.6vw,20px);max-width:36em;margin-top:18px;color:#dfe5ff}
+form{margin-top:28px;background:#fff;color:#0c1330;border-radius:18px;padding:18px;display:grid;gap:12px;box-shadow:0 18px 40px rgba(5,14,60,.35)}
+.row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px}
+@media(max-width:520px){.row{grid-template-columns:minmax(0,1fr)}}
+label{font-size:14px;font-weight:600;display:grid;gap:5px}
+input,select{font:inherit;font-size:16px;min-height:46px;padding:10px 12px;border:1.5px solid #c9cfe4;border-radius:10px;background:#fff;color:#0c1330;width:100%}
+input:focus,select:focus,button:focus-visible{outline:3px solid var(--hot);outline-offset:2px;border-color:var(--blue)}
+.roles{display:flex;flex-wrap:wrap;gap:8px}
+.roles input{position:absolute;opacity:0;width:1px;height:1px}
+.roles label{display:block;cursor:pointer;padding:10px 14px;border:1.5px solid #c9cfe4;border-radius:999px;font-weight:600;min-height:44px}
+.roles input:checked+span{color:#fff}
+.roles label:has(input:checked){background:var(--blue);border-color:var(--blue);color:#fff}
+.roles label:has(input:focus-visible){outline:3px solid var(--hot);outline-offset:2px}
+button{font:700 17px/1 Archivo,sans-serif;min-height:50px;border:0;border-radius:12px;background:var(--hot);color:#fff;cursor:pointer;padding:0 20px}
+button[disabled]{opacity:.6;cursor:wait}
+.fine{font-size:13px;color:#5a6385}
+#msg{font-weight:600;font-size:15px;min-height:1.4em}
+#msg.ok{color:#0b7a3e}#msg.err{color:#c0261a}
+.done{display:none;padding:8px 2px}
+form.sent .fields{display:none}form.sent .done{display:block}
+.done h3{color:var(--blue)}
+
+/* deal card */
+.deal{background:#fff;color:#0c1330;border-radius:22px;padding:22px;box-shadow:0 30px 60px rgba(3,10,50,.45);transform:rotate(1.5deg);position:relative;max-width:520px;justify-self:center;width:100%}
+.deal:after{content:"";position:absolute;left:18px;right:18px;bottom:-14px;height:14px;background:rgba(0,0,0,.18);filter:blur(10px);border-radius:50%;z-index:-1}
+.dhead{display:flex;justify-content:space-between;gap:12px;align-items:flex-start;border-bottom:2px dashed #dfe3f0;padding-bottom:14px}
+.biz{display:flex;gap:12px;align-items:center}
+.biz svg{flex:none}
+.biz b{display:block;font-size:18px}.biz small{color:#5a6385;font-size:13px}
+.stamp{flex:none;border:3px solid #0b7a3e;color:#0b7a3e;font:800 20px/1 "Big Shoulders Display",sans-serif;padding:6px 10px;border-radius:8px;transform:rotate(-6deg)}
+.dl{display:grid;gap:12px;margin-top:16px}
+.dl>div{display:flex;justify-content:space-between;gap:12px;font-size:15px}
+.dl span{color:#5a6385}.dl b{text-align:right}
+.meter{margin-top:6px}
+.meter .bar{position:relative;height:14px;background:#eef1fb;border-radius:999px}
+.meter .fv{position:absolute;top:0;bottom:0;left:30%;width:45%;background:#c8d3ff;border-radius:999px}
+.meter .pin{position:absolute;top:-6px;width:4px;height:26px;background:var(--hot);border-radius:2px;left:55%}
+.meter .ticks{display:flex;justify-content:space-between;font-size:13px;color:#5a6385;margin-top:6px}
+.split{display:flex;height:40px;border-radius:10px;overflow:hidden;margin-top:6px;font-size:13px;font-weight:700}
+.split div{display:flex;align-items:center;justify-content:center;color:#fff}
+.sample{font-size:13px;color:#cfd7ff;text-align:center;margin-top:18px}
+
+/* sections */
+.kicker{font-weight:700;color:var(--hot);margin-bottom:10px}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin-top:36px;border-top:4px solid var(--ink)}
+@media(max-width:860px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.steps{grid-template-columns:minmax(0,1fr)}}
+.step{padding:22px 20px 22px 0}
+.step h3{margin-bottom:8px}
+.step p{color:var(--mute)}
+.who{background:var(--blue2);color:#fff}
+.wgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,40px);margin-top:32px}
+@media(max-width:860px){.wgrid{grid-template-columns:minmax(0,1fr)}}
+.wgrid h3{font-size:30px;margin-bottom:10px}
+.wgrid ul{margin:0;padding-left:18px;color:#dfe5ff}.wgrid li{margin:6px 0}
+.why{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(24px,5vw,72px);align-items:start}
+@media(max-width:860px){.why{grid-template-columns:minmax(0,1fr)}}
+.big{font:800 clamp(64px,10vw,128px)/.9 "Big Shoulders Display",sans-serif;color:var(--blue)}
+:root[data-theme=dark] .big{color:#8ea2ff}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .big{color:#8ea2ff}}
+.why p+p{margin-top:14px}.why .mute{color:var(--mute)}
+details{border-bottom:1px solid var(--line);padding:16px 0}
+summary{cursor:pointer;font-weight:700;font-size:18px;min-height:28px}
+details p{margin-top:10px;color:var(--mute);max-width:70ch}
+.final{background:var(--hot);color:#fff;text-align:center}
+.final a{display:inline-block;margin-top:20px;background:#fff;color:#0c1330;text-decoration:none;font-weight:700;padding:14px 24px;border-radius:12px}
+footer{background:#070b18;color:#a7b0cf;font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between}
+footer p{max-width:70ch}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<nav>
+  <a class="logo" href="#top" aria-label="Fieldmark home">
+    <svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><rect x="1" y="1" width="28" height="28" rx="7" fill="#fff"/><path d="M8 22V8h13M8 15h9" stroke="#1537c9" stroke-width="3.6" fill="none" stroke-linecap="round"/><circle cx="22" cy="21" r="3" fill="#ff4d1f"/></svg>
+    Fieldmark
+  </a>
+  <div class="links"><a href="#how">How it works</a><a href="#who">Who it's for</a><a href="#faq">FAQ</a><a class="cta" href="#join">Join the waitlist</a></div>
+</nav>
+
+<header class="hero band" id="top">
+  <div class="wrap hgrid">
+    <div>
+      <h1>Get paid for your name. Keep your eligibility.</h1>
+      <p class="lede">Fieldmark turns a local business's offer into a deal that clears the College Sports Commission's NIL Go review, is priced at fair market value, and sets your tax money aside before you spend it.</p>
+
+      <form id="join" novalidate>
+        <div class="fields">
+          <div class="row">
+            <label for="email">Email<input id="email" name="email" type="email" autocomplete="email" placeholder="you@school.edu" required></label>
+            <label for="school">School and sport<input id="school" name="school" type="text" placeholder="Optional, e.g. Ohio State volleyball"></label>
+          </div>
+          <div>
+            <div style="font-size:14px;font-weight:600;margin-bottom:6px">I'm a…</div>
+            <div class="roles" role="radiogroup" aria-label="Your role">
+              <label><input type="radio" id="r-athlete" name="role" value="athlete" checked>College athlete</label>
+              <label><input type="radio" id="r-hs" name="role" value="hs_athlete">High school athlete</label>
+              <label><input type="radio" id="r-parent" name="role" value="parent">Parent</label>
+              <label><input type="radio" id="r-biz" name="role" value="business">Business</label>
+              <label><input type="radio" id="r-school" name="role" value="school">School or collective</label>
+            </div>
+          </div>
+          <input type="text" id="hp" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px">
+          <button id="go" type="submit">Join the waitlist</button>
+          <div id="msg" role="status" aria-live="polite"></div>
+          <p class="fine">Early access goes out by school, in the order people joined. We only email you about Fieldmark.</p>
+        </div>
+        <div class="done">
+          <h3>You're on the list.</h3>
+          <p style="margin-top:6px">We'll email you when Fieldmark opens at your school. Know a teammate with a deal on the table? Send them this page.</p>
+          <button type="button" id="copy" style="margin-top:14px;background:var(--blue)">Copy link for a teammate</button>
+        </div>
+      </form>
+    </div>
+
+    <div>
+      <article class="deal" aria-label="Sample deal card">
+        <div class="dhead">
+          <div class="biz">
+            <svg width="46" height="46" viewBox="0 0 46 46" aria-hidden="true"><rect width="46" height="46" rx="12" fill="#3b2316"/><path d="M13 19h17v8a8 8 0 0 1-8 8h-1a8 8 0 0 1-8-8z" fill="#f4e7d7"/><path d="M30 21h2a4 4 0 0 1 0 8h-2" stroke="#f4e7d7" stroke-width="2.5" fill="none"/><path d="M18 11c-2 3 2 4 0 7M23 10c-2 3 2 4 0 7" stroke="#c99a6e" stroke-width="2" fill="none" stroke-linecap="round"/></svg>
+            <div><b>Riverside Coffee Co.</b><small>Local business offer</small></div>
+          </div>
+          <div class="stamp">CLEARED</div>
+        </div>
+        <div class="dl">
+          <div><span>Deliverables</span><b>2 Instagram posts, 1 store visit</b></div>
+          <div><span>Offer</span><b>$1,200</b></div>
+          <div style="display:block">
+            <div style="display:flex;justify-content:space-between"><span>Fair market value range</span><b>$900 – $1,500</b></div>
+            <div class="meter"><div class="bar"><div class="fv"></div><div class="pin" title="Offer"></div></div><div class="ticks"><span>$0</span><span>$1,200 offer inside range</span><span>$2,000</span></div></div>
+          </div>
+          <div style="display:block">
+            <div style="display:flex;justify-content:space-between"><span>Where the $1,200 goes</span><b>Auto-split on payday</b></div>
+            <div class="split"><div style="width:75%;background:#1537c9">You keep $900</div><div style="width:25%;background:#ff4d1f">Taxes $300</div></div>
+          </div>
+          <div><span>NIL Go filing</span><b>Submitted for you</b></div>
+        </div>
+      </article>
+      <p class="sample">Sample deal, for illustration</p>
+    </div>
+  </div>
+</header>
+
+<section class="band" id="how">
+  <div class="wrap">
+    <p class="kicker">How it works</p>
+    <h2>From "a business DM'd me" to money in your account.</h2>
+    <div class="steps" id="steps"></div>
+  </div>
+</section>
+
+<section class="band who" id="who">
+  <div class="wrap">
+    <h2>Built for the deals your school's collective doesn't touch.</h2>
+    <div class="wgrid" id="whogrid"></div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap why">
+    <div><div class="big">$600</div><p style="font-weight:700;margin-top:10px">The line where a third-party NIL deal has to be reported for review.</p></div>
+    <div>
+      <p>Since the 2025 House settlement, Division I athletes report third-party NIL deals of $600 or more to NIL Go, the clearinghouse run by the College Sports Commission. A deal can be rejected if the business has no real business purpose for it or the pay is out of line with fair market value.</p>
+      <p class="mute">That review is built for agents and collectives. A barista paying a setter $1,200 to post about cold brew has neither. Fieldmark is the missing piece: a deal desk for the small deals that add up.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="faq" style="padding-top:0">
+  <div class="wrap">
+    <h2 style="margin-bottom:12px">Questions</h2>
+    <div id="faqs"></div>
+  </div>
+</section>
+
+<section class="band final">
+  <div class="wrap">
+    <h2>Your name is worth something. Get it in writing.</h2>
+    <a href="#join">Join the waitlist</a>
+  </div>
+</section>
+
+<footer class="band">
+  <div class="wrap">
+    <p>Fieldmark is not a law firm, tax advisor or registered athlete agent. Rules differ by state, association and school; always check with your compliance office before you sign.</p>
+    <p>© 2026 Fieldmark</p>
+  </div>
+</footer>
+
+<script>
+{
+const CONFIG={
+  // When this page is hosted on your own domain, paste a form endpoint here
+  // (e.g. a Formspree form URL like https://formspree.io/f/xxxxxxx). It receives JSON.
+  endpoint:""
+};
+
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const steps=[
+  ["Forward the offer","Paste the DM, email or text. We pull out who's paying, what they want and when."],
+  ["We price it","You see a fair market value range for your sport, school and following, so you know if it's a lowball or a red flag."],
+  ["We paper and file it","A plain-English contract both sides sign, and the NIL Go disclosure filed before you post."],
+  ["You get paid, taxes covered","Payment lands with a share held back for taxes, and a year-end summary for whoever does your return."]
+];
+document.getElementById("steps").innerHTML=steps.map(([h,p])=>`<div class="step"><h3>${esc(h)}</h3><p>${esc(p)}</p></div>`).join("");
+
+const who=[
+  ["Athletes",["Know what a deal is worth before you say yes","Stay eligible: every deal reviewed and filed","Taxes set aside so April doesn't hurt"]],
+  ["Parents",["See every deal, contract and payment in one place","High school rules vary by state; we check yours","No surprise 1099s"]],
+  ["Local businesses",["Work with athletes from the school your customers cheer for","A contract and deliverables that hold up to review","Pay once; we handle the paperwork"]]
+];
+document.getElementById("whogrid").innerHTML=who.map(([h,l])=>`<div><h3>${esc(h)}</h3><ul>${l.map(x=>`<li>${esc(x)}</li>`).join("")}</ul></div>`).join("");
+
+const faqs=[
+  ["What does Fieldmark cost?","Pricing is set before launch. The plan is a flat fee per deal paid by the business, so athletes keep what they're offered."],
+  ["Do you find deals for me?","Not at first. We start with the offers you already get and make them clean, fair and filed. Matching athletes and businesses comes later."],
+  ["Is this only for Division I?","NIL Go reporting applies to Division I. Division II, III, NAIA and high school athletes still need contracts, fair pricing and tax help, and rules differ by state."],
+  ["Are you my agent?","No. We don't negotiate on your behalf or take a cut of your deals. Some states require registered agents for that; we'll point you to one if you need it."],
+  ["Is my school involved?","Your compliance office stays in the loop. Many schools require you to disclose deals to them as well; we'll prep that too."]
+];
+document.getElementById("faqs").innerHTML=faqs.map(([q,a])=>`<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join("");
+
+const form=document.getElementById("join"),msg=document.getElementById("msg"),go=document.getElementById("go");
+const say=(t,c)=>{msg.textContent=t;msg.className=c||""};
+let dbp=null;
+if(window.claude?.use) dbp=window.claude.use("db").catch(()=>null);
+
+async function save(entry){
+  if(CONFIG.endpoint){
+    const r=await fetch(CONFIG.endpoint,{method:"POST",headers:{"Content-Type":"application/json","Accept":"application/json"},body:JSON.stringify(entry)});
+    if(!r.ok) throw new Error("bad status "+r.status);
+    return;
+  }
+  const db=dbp?await Promise.race([dbp,new Promise(r=>setTimeout(()=>r(null),10000))]):null;
+  if(!db) throw new Error("no-backend");
+  const id=entry.email.toLowerCase().replace(/[^a-z0-9]+/g,"_").slice(0,120);
+  await db.doc("waitlist/"+id).set(entry);
+}
+
+form.addEventListener("submit",async e=>{
+  e.preventDefault();
+  if(document.getElementById("hp").value){form.classList.add("sent");return}
+  const email=document.getElementById("email").value.trim();
+  if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)){say("Enter a valid email.","err");document.getElementById("email").focus();return}
+  const role=form.querySelector('input[name=role]:checked')?.value||"athlete";
+  const school=document.getElementById("school").value.trim().slice(0,120);
+  const d=new Date();
+  const entry={email,role,school,joined:d.toISOString(),local:`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,"0")}-${String(d.getDate()).padStart(2,"0")}`,ref:location.hash.slice(1,40)||""};
+  go.disabled=true;say("Saving…");
+  try{await save(entry);form.reset();form.classList.add("sent");say("")}
+  catch(err){say(err.message==="no-backend"?"The waitlist isn't connected on this copy of the page yet.":"Couldn't save that. Try again in a moment.","err")}
+  finally{go.disabled=false}
+});
+
+document.getElementById("copy").addEventListener("click",async e=>{
+  try{await navigator.clipboard.writeText(location.href.split("#")[0]);e.target.textContent="Link copied"}
+  catch{e.target.textContent=location.href.split("#")[0]}
+});
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('#email,#school,#r-athlete,#r-hs,#r-parent,#r-biz,#r-school').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
