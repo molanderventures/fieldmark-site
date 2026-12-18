@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Fieldmark NIL waitlist</title>
-<meta name="claude:search" content="Landing page for Fieldmark NIL, a service that helps college and high school athletes turn NIL offers into fair, written deals that are ready to report to compliance, with a clear amount to set aside for taxes. Visitors join a waitlist by email and pick their role. Bold royal blue and white sports-jersey look with a sample deal card as the hero picture.">
+<title>Fieldmark NIL: college athlete deals for local businesses</title>
+<meta name="claude:search" content="Landing page for Fieldmark NIL, a deal desk that helps local businesses hire college athletes for promotion with a fair-market price, a one-page contract and the athlete's NIL Go report prepared, for $99 per deal. Starting at Georgia Southern. Visitors join a waitlist by email and pick their role. Bold royal blue and white sports-jersey look with a sample deal card as the hero picture.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800&family=Archivo:wght@400;500;600;700&display=swap">
 <style>
@@ -116,34 +116,32 @@ footer p{max-width:70ch}
 <header class="hero band" id="top">
   <div class="wrap hgrid">
     <div>
-      <h1>Get paid for your name. Keep your eligibility.</h1>
-      <p class="lede">Fieldmark NIL turns a local business's offer into a deal that's priced at fair market value, written in a plain contract, and ready for you to report to NIL Go, the College Sports Commission's clearinghouse. Plus a clear number for what to set aside for taxes.</p>
+      <h1>Hire a college athlete. Skip the lawyer.</h1>
+      <p class="lede">Fieldmark NIL prices your deal at fair market value, puts it in a one-page contract, and prepares the athlete's report to NIL Go, the College Sports Commission's clearinghouse. A $1,000 deal shouldn't need a $1,000 lawyer. $99 per deal for founding businesses. Starting at Georgia Southern.</p>
 
       <form id="join" novalidate>
         <div class="fields">
           <div class="row">
-            <label for="email">Email<input id="email" name="email" type="email" autocomplete="email" placeholder="you@school.edu" required></label>
-            <label for="school">School and sport<input id="school" name="school" type="text" placeholder="Optional, e.g. Ohio State volleyball"></label>
+            <label for="email">Email<input id="email" name="email" type="email" autocomplete="email" placeholder="you@yourbusiness.com" required></label>
+            <label for="school">Business or school<input id="school" name="school" type="text" placeholder="Optional"></label>
           </div>
           <div>
             <div style="font-size:14px;font-weight:600;margin-bottom:6px">I'm a…</div>
             <div class="roles" role="radiogroup" aria-label="Your role">
-              <label><input type="radio" id="r-athlete" name="role" value="athlete" checked>College athlete</label>
-              <label><input type="radio" id="r-hs" name="role" value="hs_athlete">High school athlete</label>
-              <label><input type="radio" id="r-parent" name="role" value="parent">Parent</label>
-              <label><input type="radio" id="r-biz" name="role" value="business">Business</label>
+              <label><input type="radio" id="r-biz" name="role" value="business" checked>Business</label>
+              <label><input type="radio" id="r-athlete" name="role" value="athlete">College athlete</label>
               <label><input type="radio" id="r-school" name="role" value="school">School or collective</label>
             </div>
           </div>
           <input type="text" id="hp" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px">
           <button id="go" type="submit">Join the waitlist</button>
           <div id="msg" role="status" aria-live="polite"></div>
-          <p class="fine">Early access goes out by school, in the order people joined. We only email you about Fieldmark NIL.</p>
+          <p class="fine">Early access goes out by school, in the order people joined. Founding businesses lock in $99 per deal. We only email you about Fieldmark NIL.</p>
         </div>
         <div class="done">
           <h3>You're on the list.</h3>
-          <p style="margin-top:6px">We'll email you when Fieldmark NIL opens at your school. Know a teammate with a deal on the table? Send them this page.</p>
-          <button type="button" id="copy" style="margin-top:14px;background:var(--blue)">Copy link for a teammate</button>
+          <p style="margin-top:6px">We'll email you when Fieldmark NIL opens near you. Know a business owner who'd want an athlete on their side? Send them this page.</p>
+          <button type="button" id="copy" style="margin-top:14px;background:var(--blue)">Copy link to share</button>
         </div>
       </form>
     </div>
@@ -168,7 +166,7 @@ footer p{max-width:70ch}
             <div style="display:flex;justify-content:space-between"><span>Suggested tax set-aside</span><b>25% of $1,200</b></div>
             <div class="split"><div style="width:75%;background:#1537c9">Spend $900</div><div style="width:25%;background:#ff4d1f">Save $300</div></div>
           </div>
-          <div><span>NIL Go report</span><b>Ready for you to submit</b></div>
+          <div><span>NIL Go report</span><b>Ready for the athlete to submit</b></div>
         </div>
       </article>
       <p class="sample">Sample deal, for illustration</p>
@@ -179,7 +177,7 @@ footer p{max-width:70ch}
 <section class="band" id="how">
   <div class="wrap">
     <p class="kicker">How it works</p>
-    <h2>From "a business DM'd me" to money in your account.</h2>
+    <h2>From "we should get an athlete" to a signed deal in a few days.</h2>
     <div class="steps" id="steps"></div>
   </div>
 </section>
@@ -210,14 +208,14 @@ footer p{max-width:70ch}
 
 <section class="band final">
   <div class="wrap">
-    <h2>Your name is worth something. Get it in writing.</h2>
+    <h2>Your first athlete deal, done right, for $99.</h2>
     <a href="#join">Join the waitlist</a>
   </div>
 </section>
 
 <footer class="band">
   <div class="wrap">
-    <p>Fieldmark NIL is not a law firm, tax advisor or registered athlete agent. Rules differ by state, association and school; always check with your compliance office before you sign.</p>
+    <p>Fieldmark NIL is not a law firm, tax advisor or registered athlete agent. Fair market value ranges and tax set-aside figures are estimates. Rules differ by state, association and school; athletes should check with their compliance office before they sign.</p>
     <p>Questions? <a href="mailto:fieldmarknil@gmail.com">fieldmarknil@gmail.com</a> · <a href="tel:+16468549201">(646) 854-9201</a><br>© 2026 Fieldmark NIL</p>
   </div>
 </footer>
@@ -232,28 +230,29 @@ const CONFIG={
 
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const steps=[
-  ["Forward the offer","Paste the DM, email or text. We pull out who's paying, what they want and when."],
-  ["We price it","You see a fair market value range for your sport, school and following, so you know if it's a lowball or a red flag."],
-  ["We paper it","A plain-English contract both sides sign, and everything you need to report the deal to NIL Go before you post."],
-  ["You get paid, taxes planned","The business pays you directly. We tell you how much to set aside for taxes, and send a year-end summary for whoever does your return."]
+  ["Tell us what you want","Which athlete, or what kind, and what they'd do: posts, an appearance, a signing. We write it up as clear deliverables."],
+  ["We price it","A fair market value range for that athlete's sport, school and following, so the deal makes sense for you and holds up in review."],
+  ["We paper it","A one-page, plain-English contract both sides sign, and everything the athlete needs to report the deal to NIL Go."],
+  ["You pay the athlete directly","Your money goes straight to the athlete, never through us. Our $99 fee is billed separately."]
 ];
 document.getElementById("steps").innerHTML=steps.map(([h,p])=>`<div class="step"><h3>${esc(h)}</h3><p>${esc(p)}</p></div>`).join("");
 
 const who=[
-  ["Athletes",["Know what a deal is worth before you say yes","Stay eligible: every deal priced, papered and ready to report","Know what to set aside so April doesn't hurt"]],
-  ["Parents",["See every deal, contract and payment in one place","High school rules vary by state; we check yours","No surprise 1099s"]],
-  ["Local businesses",["Work with athletes from the school your customers cheer for","A contract and deliverables that hold up to review","Pay once; we handle the paperwork"]]
+  ["Local businesses",["Work with athletes from the school your customers cheer for","A fair price and a contract built for NIL Go review","$99 per deal; we handle the paperwork"]],
+  ["Athletes",["A deal priced at fair market value, in writing","Your NIL Go report prepared for you to submit","A suggested amount to set aside for taxes"]],
+  ["Schools and collectives",["Small local deals arrive priced and documented","Compliance sees the same paperwork the athlete reports","We work for the business; athletes keep their own advisors"]]
 ];
 document.getElementById("whogrid").innerHTML=who.map(([h,l])=>`<div><h3>${esc(h)}</h3><ul>${l.map(x=>`<li>${esc(x)}</li>`).join("")}</ul></div>`).join("");
 
 const faqs=[
   ["What does Fieldmark NIL cost?","A flat fee per deal, paid by the business: $99 for our founding businesses. Athletes keep what they're offered."],
-  ["Do you find deals for me?","Not at first. We start with the offers you already get and make them clean, fair and ready to report. Matching athletes and businesses comes later."],
-  ["Is this only for Division I?","NIL Go reporting applies to Division I. Division II, III, NAIA and high school athletes still need contracts, fair pricing and tax help, and rules differ by state."],
-  ["Are you my agent?","No. We don't negotiate on your behalf or take a cut of your deals. Some states require registered agents for that; we'll point you to one if you need it."],
-  ["Do you hold my money?","No. The business pays you directly. Our fee is billed to the business separately."],
-  ["Who reports the deal to NIL Go?","You do. Athletes report their own deals. We prepare everything the report asks for, so it takes you a few minutes."],
-  ["Is my school involved?","Your compliance office stays in the loop. Many schools require you to disclose deals to them as well; we'll prep that too."]
+  ["Who do you work for?","The business. Fieldmark NIL is hired and paid by the business; the athlete is the other party to the deal and is free to have their own advisor or agent."],
+  ["Where are you starting?","Georgia Southern. We're signing up founding businesses there first, then adding schools in the order people join the waitlist."],
+  ["Is this only for Division I?","NIL Go reporting applies to Division I. Athletes in other divisions still benefit from a fair price and a written contract, but the rules differ by association and state."],
+  ["Are you the athlete's agent?","No. We don't represent athletes, negotiate on their behalf or take a cut of their pay."],
+  ["Do you hold the money?","No. The business pays the athlete directly. Our fee is billed to the business separately."],
+  ["Who reports the deal to NIL Go?","The athlete does. Athletes report their own deals; we prepare everything the report asks for, so it takes them a few minutes."],
+  ["Is the school involved?","The athlete's compliance office stays in the loop. Many schools require athletes to disclose deals to them as well, and we prepare that too."]
 ];
 document.getElementById("faqs").innerHTML=faqs.map(([q,a])=>`<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join("");
 
@@ -279,7 +278,7 @@ form.addEventListener("submit",async e=>{
   if(document.getElementById("hp").value){form.classList.add("sent");return}
   const email=document.getElementById("email").value.trim();
   if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)){say("Enter a valid email.","err");document.getElementById("email").focus();return}
-  const role=form.querySelector('input[name=role]:checked')?.value||"athlete";
+  const role=form.querySelector('input[name=role]:checked')?.value||"business";
   const school=document.getElementById("school").value.trim().slice(0,120);
   const d=new Date();
   const entry={email,role,school,joined:d.toISOString(),local:`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,"0")}-${String(d.getDate()).padStart(2,"0")}`,ref:location.hash.slice(1,40)||""};
@@ -295,6 +294,6 @@ document.getElementById("copy").addEventListener("click",async e=>{
 });
 }
 </script>
-<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('#email,#school,#r-athlete,#r-hs,#r-parent,#r-biz,#r-school').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('#email,#school,#r-biz,#r-athlete,#r-school').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
 </body>
 </html>
